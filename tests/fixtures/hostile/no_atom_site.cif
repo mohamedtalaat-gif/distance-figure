@@ -1,0 +1,4 @@
+data_MADE_UP
+#
+_exptl.method   'X-RAY DIFFRACTION'
+#

@@ -1,0 +1,35 @@
+HEADER    MADE UP FOR THE TESTS
+EXPDTA    X-RAY DIFFRACTION
+REMARK   2
+REMARK   2 RESOLUTION.    2.50 ANGSTROMS.
+MODEL        1
+ATOM      1  N   CYS A   1      -1.900   0.500  -4.600  1.00 24.00           N  
+ATOM      2  CA  CYS A   1      -0.600   0.600  -4.100  1.00 24.00           C  
+ATOM      3  C   CYS A   1      -0.200   2.000  -4.400  1.00 24.00           C  
+ATOM      4  O   CYS A   1      -0.900   2.900  -4.100  1.00 24.00           O  
+ATOM      5  CB  CYS A   1       0.300  -0.100  -3.900  1.00 24.00           C  
+ATOM      6  SG  CYS A   1       0.000   0.000  -2.300  1.00 24.00           S  
+HETATM    7 FE   HEM C 601       0.000   0.000   0.000  1.00 31.00          FE  
+HETATM    8  NA  HEM C 601       2.030   0.000   0.000  1.00 28.00           N  
+HETATM    9  NB  HEM C 601       0.000   2.030   0.000  1.00 28.00           N  
+HETATM   10  NC  HEM C 601      -2.030   0.000   0.000  1.00 28.00           N  
+HETATM   11  ND  HEM C 601       0.000  -2.030   0.000  1.00 28.00           N  
+HETATM   12  C1A HEM C 601       2.750   1.050   0.000  1.00 27.00           C  
+HETATM   13  C2A HEM C 601       2.750  -1.050   0.000  1.00 27.00           C  
+HETATM   14  C3A HEM C 601      -2.750   1.050   0.000  1.00 27.00           C  
+HETATM   15  C4A HEM C 601      -2.750  -1.050   0.000  1.00 27.00           C  
+HETATM   16  C5A HEM C 601       1.050   2.750   0.000  1.00 27.00           C  
+HETATM   17  C6A HEM C 601      -1.050   2.750   0.000  1.00 27.00           C  
+HETATM   18  C7A HEM C 601       1.050  -2.750   0.000  1.00 27.00           C  
+HETATM   19  C8A HEM C 601      -1.050  -2.750   0.000  1.00 27.00           C  
+HETATM   20  CHA HEM C 601       2.450   2.450   0.000  1.00 26.00           C  
+HETATM   21  CHB HEM C 601      -2.450   2.450   0.000  1.00 26.00           C  
+HETATM   22  CHC HEM C 601      -2.450  -2.450   0.000  1.00 26.00           C  
+HETATM   23  CHD HEM C 601       2.450  -2.450   0.000  1.00 26.00           C  
+HETATM   24  N1  LIG D 602       0.600   0.000   2.100  1.00 40.00           N  
+HETATM   25  C2  LIG D 602       1.700   0.000   2.900  1.00 40.00           C  
+HETATM   26  C3  LIG D 602      -0.400   0.000   2.950  1.00 40.00           C  
+HETATM   27  C4  LIG D 602      -0.100   0.000   4.300  1.00 40.00           C  
+HETATM   28  C5  LIG D 602       1.300   0.000   4.300  1.00 40.00           C  
+HETATM   29  O6  LIG D 602      -1.000   0.000   5.300  1.00 40.00           O  
+END

@@ -1,0 +1,56 @@
+data_MADE_UP
+#
+_exptl.method   'X-RAY DIFFRACTION'
+#
+_refine.ls_d_res_high   2.50
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.auth_seq_id
+_atom_site.auth_comp_id
+_atom_site.auth_asym_id
+_atom_site.auth_atom_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1 N N . CYS A 1 ? -1.900 0.500 -4.600 1.00 24.00 1 CYS A N 1
+ATOM 2 C CA . CYS A 1 ? -0.600 0.600 -4.100 1.00 24.00 1 CYS A CA 1
+ATOM 3 C C . CYS A 1 ? -0.200 2.000 -4.400 1.00 24.00 1 CYS A C 1
+ATOM 4 O O . CYS A 1 ? -0.900 2.900 -4.100 1.00 24.00 1 CYS A O 1
+ATOM 5 C CB . CYS A 1 ? 0.300 -0.100 -3.900 1.00 24.00 1 CYS A CB 1
+ATOM 6 S SG . CYS A 1 ? 0.000 0.000 -2.300 1.00 24.00 1 CYS A SG 1
+HETATM 7 FE FE . HEM C . ? abc 0.000 0.000 1.00 31.00 601 HEM C FE 1
+HETATM 8 N NA . HEM C . ? 2.030 0.000 0.000 1.00 28.00 601 HEM C NA 1
+HETATM 9 N NB . HEM C . ? 0.000 2.030 0.000 1.00 28.00 601 HEM C NB 1
+HETATM 10 N NC . HEM C . ? -2.030 0.000 0.000 1.00 28.00 601 HEM C NC 1
+HETATM 11 N ND . HEM C . ? 0.000 -2.030 0.000 1.00 28.00 601 HEM C ND 1
+HETATM 12 C C1A . HEM C . ? 2.750 1.050 0.000 1.00 27.00 601 HEM C C1A 1
+HETATM 13 C C2A . HEM C . ? 2.750 -1.050 0.000 1.00 27.00 601 HEM C C2A 1
+HETATM 14 C C3A . HEM C . ? -2.750 1.050 0.000 1.00 27.00 601 HEM C C3A 1
+HETATM 15 C C4A . HEM C . ? -2.750 -1.050 0.000 1.00 27.00 601 HEM C C4A 1
+HETATM 16 C C5A . HEM C . ? 1.050 2.750 0.000 1.00 27.00 601 HEM C C5A 1
+HETATM 17 C C6A . HEM C . ? -1.050 2.750 0.000 1.00 27.00 601 HEM C C6A 1
+HETATM 18 C C7A . HEM C . ? 1.050 -2.750 0.000 1.00 27.00 601 HEM C C7A 1
+HETATM 19 C C8A . HEM C . ? -1.050 -2.750 0.000 1.00 27.00 601 HEM C C8A 1
+HETATM 20 C CHA . HEM C . ? 2.450 2.450 0.000 1.00 26.00 601 HEM C CHA 1
+HETATM 21 C CHB . HEM C . ? -2.450 2.450 0.000 1.00 26.00 601 HEM C CHB 1
+HETATM 22 C CHC . HEM C . ? -2.450 -2.450 0.000 1.00 26.00 601 HEM C CHC 1
+HETATM 23 C CHD . HEM C . ? 2.450 -2.450 0.000 1.00 26.00 601 HEM C CHD 1
+HETATM 24 N N1 . LIG D . ? 0.600 0.000 2.100 1.00 40.00 602 LIG D N1 1
+HETATM 25 C C2 . LIG D . ? 1.700 0.000 2.900 1.00 40.00 602 LIG D C2 1
+HETATM 26 C C3 . LIG D . ? -0.400 0.000 2.950 1.00 40.00 602 LIG D C3 1
+HETATM 27 C C4 . LIG D . ? -0.100 0.000 4.300 1.00 40.00 602 LIG D C4 1
+HETATM 28 C C5 . LIG D . ? 1.300 0.000 4.300 1.00 40.00 602 LIG D C5 1
+HETATM 29 O O6 . LIG D . ? -1.000 0.000 5.300 1.00 40.00 602 LIG D O6 1
+#

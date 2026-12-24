@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="669" viewBox="0 0 760 669" role="img" data-scene-sha256="8c17cf393943f161d737856484d6dc0e1928d33704b3326cbab9b8a9efded3e7">
+<title>9BV6: iron to ligand nitrogen</title>
+<desc>B:601:HEM:FE to C:602:A1ASU:N11 2.207 &#197;</desc>
+<metadata id="distance-figure">{&quot;provenance&quot;:{&quot;input_bytes&quot;:461483,&quot;input_sha256&quot;:&quot;278bedcd852dd85e56a5fff947f60d141f13d1fbf9d49abf5ee1fef0c70b6d6a&quot;,&quot;parameters_sha256&quot;:&quot;52645b92263b78b2c678c058d8e48c36fd51b19cb6fe7c5e3010f87afe832c05&quot;,&quot;rules_sha256&quot;:&quot;35fec0667e2e463022b1b31127d37ea03bcfa301d077b6b93c3c9584f6d3f5f6&quot;,&quot;structure_check&quot;:{&quot;rules_sha256&quot;:&quot;dba0c0705cc34cd71c3ccf8ff0bfa615c2136518f4c2d389537a0d12716111c7&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;tool&quot;:&quot;distance-figure&quot;,&quot;tool_version&quot;:&quot;1.0.0&quot;},&quot;scene&quot;:{&quot;atoms&quot;:[{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C1A&quot;,&quot;xyz&quot;:[-15290,-20191,-9822]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C1B&quot;,&quot;xyz&quot;:[-15997,-23916,-11931]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C1C&quot;,&quot;xyz&quot;:[-16130,-25935,-8071]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C1D&quot;,&quot;xyz&quot;:[-15239,-22285,-6030]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C2A&quot;,&quot;xyz&quot;:[-15253,-19371,-11015]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C2B&quot;,&quot;xyz&quot;:[-16322,-25113,-12705]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C2C&quot;,&quot;xyz&quot;:[-16194,-26777,-6905]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C2D&quot;,&quot;xyz&quot;:[-15027,-21102,-5240]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C3A&quot;,&quot;xyz&quot;:[-15411,-20175,-12077]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C3B&quot;,&quot;xyz&quot;:[-16486,-26130,-11843]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C3C&quot;,&quot;xyz&quot;:[-15917,-26022,-5831]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C3D&quot;,&quot;xyz&quot;:[-14966,-20033,-6034]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C4A&quot;,&quot;xyz&quot;:[-15561,-21535,-11611]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C4B&quot;,&quot;xyz&quot;:[-16272,-25604,-10503]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C4C&quot;,&quot;xyz&quot;:[-15671,-24679,-6294]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:C4D&quot;,&quot;xyz&quot;:[-15144,-20502,-7399]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CAA&quot;,&quot;xyz&quot;:[-15052,-17836,-11065]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CAB&quot;,&quot;xyz&quot;:[-16829,-27616,-12068]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CAC&quot;,&quot;xyz&quot;:[-15866,-26446,-4354]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CAD&quot;,&quot;xyz&quot;:[-14759,-18574,-5599]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CBA&quot;,&quot;xyz&quot;:[-13570,-17494,-11097]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CBB&quot;,&quot;xyz&quot;:[-17324,-28178,-13173]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CBC&quot;,&quot;xyz&quot;:[-14808,-26262,-3573]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CBD&quot;,&quot;xyz&quot;:[-13282,-18209,-5646]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CGA&quot;,&quot;xyz&quot;:[-13396,-16061,-11488]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CGD&quot;,&quot;xyz&quot;:[-12999,-16996,-4786]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CHA&quot;,&quot;xyz&quot;:[-15154,-19724,-8521]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CHB&quot;,&quot;xyz&quot;:[-15748,-22651,-12426]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CHC&quot;,&quot;xyz&quot;:[-16354,-26350,-9351]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CHD&quot;,&quot;xyz&quot;:[-15352,-23566,-5541]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CMA&quot;,&quot;xyz&quot;:[-15440,-19762,-13555]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CMB&quot;,&quot;xyz&quot;:[-16429,-25137,-14255]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CMC&quot;,&quot;xyz&quot;:[-16521,-28273,-6955]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;B:601:HEM:CMD&quot;,&quot;xyz&quot;:[-14895,-21146,-3705]},{&quot;element&quot;:&quot;FE&quot;,&quot;id&quot;:&quot;B:601:HEM:FE&quot;,&quot;xyz&quot;:[-15603,-23114,-8960]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;B:601:HEM:NA&quot;,&quot;xyz&quot;:[-15489,-21501,-10225]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;B:601:HEM:NB&quot;,&quot;xyz&quot;:[-15980,-24265,-10597]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;B:601:HEM:NC&quot;,&quot;xyz&quot;:[-15812,-24665,-7656]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;B:601:HEM:ND&quot;,&quot;xyz&quot;:[-15308,-21883,-7345]},{&quot;element&quot;:&quot;O&quot;,&quot;id&quot;:&quot;B:601:HEM:O1A&quot;,&quot;xyz&quot;:[-12283,-15723,-12003]},{&quot;element&quot;:&quot;O&quot;,&quot;id&quot;:&quot;B:601:HEM:O1D&quot;,&quot;xyz&quot;:[-13867,-16080,-4780]},{&quot;element&quot;:&quot;O&quot;,&quot;id&quot;:&quot;B:601:HEM:O2A&quot;,&quot;xyz&quot;:[-14223,-15193,-11090]},{&quot;element&quot;:&quot;O&quot;,&quot;id&quot;:&quot;B:601:HEM:O2D&quot;,&quot;xyz&quot;:[-11950,-16952,-4075]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C01&quot;,&quot;xyz&quot;:[-26202,-23295,-8858]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C03&quot;,&quot;xyz&quot;:[-24013,-23057,-9709]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C04&quot;,&quot;xyz&quot;:[-23179,-22511,-10681]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C05&quot;,&quot;xyz&quot;:[-21839,-22299,-10386]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C06&quot;,&quot;xyz&quot;:[-21332,-22626,-9133]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C07&quot;,&quot;xyz&quot;:[-22175,-23175,-8168]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C08&quot;,&quot;xyz&quot;:[-23513,-23393,-8453]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C09&quot;,&quot;xyz&quot;:[-19916,-22405,-8840]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C10&quot;,&quot;xyz&quot;:[-18780,-22928,-9428]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C14&quot;,&quot;xyz&quot;:[-20188,-20749,-6910]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C15&quot;,&quot;xyz&quot;:[-19936,-20866,-5546]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C16&quot;,&quot;xyz&quot;:[-20658,-20078,-4666]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C17&quot;,&quot;xyz&quot;:[-21600,-19189,-5154]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C18&quot;,&quot;xyz&quot;:[-21841,-19080,-6510]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C19&quot;,&quot;xyz&quot;:[-21133,-19856,-7404]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C20&quot;,&quot;xyz&quot;:[-22364,-18366,-4222]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C21&quot;,&quot;xyz&quot;:[-23524,-17716,-4519]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C23&quot;,&quot;xyz&quot;:[-22733,-17431,-2230]},{&quot;element&quot;:&quot;C&quot;,&quot;id&quot;:&quot;C:602:A1ASU:C24&quot;,&quot;xyz&quot;:[-22543,-17065,-822]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;C:602:A1ASU:N11&quot;,&quot;xyz&quot;:[-17673,-22376,-8756]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;C:602:A1ASU:N12&quot;,&quot;xyz&quot;:[-18070,-21579,-7833]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;C:602:A1ASU:N13&quot;,&quot;xyz&quot;:[-19441,-21550,-7829]},{&quot;element&quot;:&quot;N&quot;,&quot;id&quot;:&quot;C:602:A1ASU:N25&quot;,&quot;xyz&quot;:[-21895,-18212,-2903]},{&quot;element&quot;:&quot;O&quot;,&quot;id&quot;:&quot;C:602:A1ASU:O02&quot;,&quot;xyz&quot;:[-25336,-23276,-9970]},{&quot;element&quot;:&quot;S&quot;,&quot;id&quot;:&quot;C:602:A1ASU:S22&quot;,&quot;xyz&quot;:[-24101,-16869,-3167]}],&quot;canvas&quot;:{&quot;figure_height&quot;:440,&quot;font_size&quot;:11,&quot;label_offset&quot;:14.0,&quot;label_size&quot;:10,&quot;line_height&quot;:14,&quot;margin&quot;:46,&quot;max_scale&quot;:60.0,&quot;measure_width&quot;:2.0,&quot;min_radius&quot;:1.5,&quot;palette&quot;:{&quot;background&quot;:&quot;#ffffff&quot;,&quot;measure&quot;:&quot;#c2185b&quot;,&quot;muted&quot;:&quot;#4d4d4d&quot;,&quot;outline&quot;:&quot;#ffffff&quot;,&quot;stick&quot;:&quot;#8a949b&quot;,&quot;text&quot;:&quot;#1a1a1a&quot;},&quot;radius_factor&quot;:0.35,&quot;row_gap&quot;:9,&quot;stick_width&quot;:3.0,&quot;theme&quot;:&quot;light&quot;,&quot;title_height&quot;:30,&quot;width&quot;:760,&quot;wrap&quot;:100},&quot;counts&quot;:{&quot;atoms_drawn&quot;:68,&quot;atoms_in_model&quot;:3529,&quot;left_out&quot;:{&quot;alternate_location&quot;:0,&quot;hydrogen&quot;:0,&quot;other_residues&quot;:3461},&quot;residues_shown&quot;:[&quot;B:601:HEM&quot;,&quot;C:602:A1ASU&quot;],&quot;rounding_step_micro&quot;:1000,&quot;skipped&quot;:0},&quot;measurements&quot;:[{&quot;a&quot;:&quot;B:601:HEM:FE&quot;,&quot;a_element&quot;:&quot;FE&quot;,&quot;b&quot;:&quot;C:602:A1ASU:N11&quot;,&quot;b_element&quot;:&quot;N&quot;,&quot;b_factor_a&quot;:70.96,&quot;b_factor_b&quot;:79.66,&quot;bound_milli&quot;:3,&quot;distance_milli&quot;:2207,&quot;n&quot;:1,&quot;occupancy_a&quot;:1.0,&quot;occupancy_b&quot;:1.0}],&quot;options&quot;:{&quot;altloc&quot;:&quot;refuse&quot;,&quot;axis&quot;:[&quot;B:601:HEM:NA&quot;,&quot;B:601:HEM:NC&quot;],&quot;confidence&quot;:null,&quot;measure&quot;:[[&quot;B:601:HEM:FE&quot;,&quot;C:602:A1ASU:N11&quot;]],&quot;metrics&quot;:[],&quot;model&quot;:null,&quot;plane&quot;:[],&quot;show&quot;:[],&quot;source&quot;:&quot;file&quot;,&quot;theme&quot;:&quot;light&quot;,&quot;title&quot;:&quot;9BV6: iron to ligand nitrogen&quot;},&quot;renderer&quot;:{&quot;name&quot;:&quot;distance-figure&quot;,&quot;rules_sha256&quot;:&quot;35fec0667e2e463022b1b31127d37ea03bcfa301d077b6b93c3c9584f6d3f5f6&quot;,&quot;version&quot;:&quot;1.0.0&quot;},&quot;source&quot;:{&quot;column&quot;:&quot;B&quot;,&quot;dpi&quot;:null,&quot;kind&quot;:&quot;experimental&quot;,&quot;methods&quot;:[&quot;X-RAY DIFFRACTION&quot;],&quot;metrics&quot;:[],&quot;resolution&quot;:&quot;3.10&quot;},&quot;sticks&quot;:[[0,4],[0,26],[0,35],[1,5],[1,27],[1,36],[2,6],[2,28],[2,37],[3,7],[3,29],[3,38],[4,8],[4,16],[5,9],[5,31],[6,10],[6,32],[7,11],[7,33],[8,12],[8,30],[9,13],[9,17],[10,14],[10,18],[11,15],[11,19],[12,27],[12,35],[13,28],[13,36],[14,29],[14,37],[15,26],[15,38],[16,20],[17,21],[18,22],[19,23],[20,24],[23,25],[24,39],[24,41],[25,40],[25,42],[34,35],[34,36],[34,37],[34,38],[43,66],[44,45],[44,49],[44,66],[45,46],[46,47],[47,48],[47,50],[48,49],[50,51],[50,64],[51,62],[52,53],[52,57],[52,64],[53,54],[54,55],[55,56],[55,58],[56,57],[58,59],[58,65],[59,67],[60,61],[60,65],[60,67],[62,63],[63,64]],&quot;view&quot;:{&quot;axis&quot;:&quot;axis&quot;,&quot;centre&quot;:[-17.634676471,-21.602558824,-8.077897059],&quot;horizontal&quot;:&quot;first measurement&quot;,&quot;matrix&quot;:[[-0.955585235,0.238323193,0.173375069],[-0.283928186,-0.586757746,-0.758353567],[-0.079004079,-0.77389754,0.628363711]],&quot;scale&quot;:21.836975}}}</metadata>
+<rect x="0" y="0" width="760" height="669" fill="#ffffff"/>
+<text x="23.00" y="20.00" font-size="14" fill="#1a1a1a" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">9BV6: iron to ligand nitrogen</text>
+<g id="atoms">
+<circle cx="242.95" cy="296.31" r="5.04" fill="#d64541" stroke="#ffffff" stroke-width="1"/>
+<circle cx="289.65" cy="306.19" r="5.04" fill="#d64541" stroke="#ffffff" stroke-width="1"/>
+<line x1="266.37" y1="293.60" x2="242.95" y2="296.31" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="266.37" y1="293.60" x2="289.65" y2="306.19" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="266.37" cy="293.60" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="264.02" y1="280.64" x2="266.37" y2="293.60" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="264.02" cy="280.64" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="293.29" y1="267.60" x2="264.02" y2="280.64" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="281.93" cy="199.28" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="293.29" cy="267.60" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="284.77" y1="218.64" x2="281.93" y2="199.28" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="289.68" y1="247.51" x2="293.29" y2="267.60" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="284.77" cy="218.64" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="289.68" y1="247.51" x2="284.77" y2="218.64" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="289.68" cy="247.51" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="284.77" y1="218.64" x2="282.59" y2="208.00" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="290.70" y1="256.53" x2="289.68" y2="247.51" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="301.49" cy="401.52" r="5.04" fill="#d64541" stroke="#ffffff" stroke-width="1"/>
+<circle cx="282.59" cy="208.00" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="290.70" cy="256.53" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="282.59" y1="208.00" x2="277.60" y2="179.05" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="278.59" y1="395.07" x2="301.49" y2="401.52" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="290.70" y1="256.53" x2="295.22" y2="284.90" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="277.60" cy="179.05" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="282.59" y1="208.00" x2="286.51" y2="231.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="290.70" y1="256.53" x2="286.51" y2="231.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="295.22" cy="284.90" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="278.59" cy="395.07" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="278.59" y1="395.07" x2="259.62" y2="413.91" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="274.93" y1="363.53" x2="278.59" y2="395.07" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="286.51" cy="231.84" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="259.62" cy="413.91" r="5.04" fill="#d64541" stroke="#ffffff" stroke-width="1"/>
+<circle cx="274.93" cy="363.53" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="278.09" y1="169.49" x2="277.60" y2="179.05" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="295.21" y1="293.58" x2="295.22" y2="284.90" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="271.95" cy="112.68" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="304.03" y1="350.47" x2="274.93" y2="363.53" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="304.03" cy="350.47" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="275.71" y1="139.32" x2="271.95" y2="112.68" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="278.09" cy="169.49" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="423.53" cy="264.64" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="445.73" y1="285.00" x2="423.53" y2="264.64" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="445.73" cy="285.00" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="295.21" cy="293.58" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="414.26" cy="179.58" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="299.11" y1="323.29" x2="304.03" y2="350.47" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="285.29" y1="231.41" x2="286.51" y2="231.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="440.00" y1="163.67" x2="414.26" y2="179.58" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="278.09" y1="169.49" x2="275.71" y2="139.32" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="440.00" cy="163.67" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="299.11" y1="323.29" x2="295.21" y2="293.58" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="495.48" cy="325.01" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="275.71" cy="139.32" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="278.09" y1="169.49" x2="280.97" y2="187.22" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="401.03" y1="267.24" x2="423.53" y2="264.64" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="495.48" y1="325.01" x2="517.05" y2="354.67" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="445.26" y1="307.55" x2="445.73" y2="285.00" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="299.11" cy="323.29" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="414.26" y1="179.58" x2="406.72" y2="199.28" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="517.05" cy="354.67" r="8.03" fill="#d9b81c" stroke="#ffffff" stroke-width="1"/>
+<line x1="295.21" y1="293.58" x2="291.65" y2="275.76" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="469.02" y1="328.79" x2="495.48" y2="325.01" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="458.24" y1="167.60" x2="440.00" y2="163.67" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="349.02" cy="254.45" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<line x1="333.09" y1="231.41" x2="349.02" y2="254.45" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="333.09" cy="231.41" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<line x1="349.02" y1="254.45" x2="377.80" y2="246.39" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="350.78" y1="206.35" x2="333.09" y2="231.41" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="377.80" cy="246.39" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<line x1="401.03" y1="267.24" x2="377.80" y2="246.39" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="350.78" cy="206.35" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="401.03" cy="267.24" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="445.26" cy="307.55" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="445.26" y1="307.55" x2="469.02" y2="328.79" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="379.43" y1="215.74" x2="377.80" y2="246.39" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="469.02" cy="328.79" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="379.43" y1="215.74" x2="350.78" y2="206.35" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="379.43" cy="215.74" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="280.97" cy="187.22" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<line x1="406.72" y1="199.28" x2="379.43" y2="215.74" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="275.71" y1="139.32" x2="277.10" y2="139.55" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="489.12" y1="371.47" x2="517.05" y2="354.67" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="285.29" y1="231.41" x2="280.97" y2="187.22" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="406.72" cy="199.28" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="285.29" cy="231.41" r="10.09" fill="#c0561d" stroke="#ffffff" stroke-width="1"/>
+<line x1="285.29" y1="231.41" x2="291.65" y2="275.76" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="291.65" cy="275.76" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<line x1="297.82" y1="322.37" x2="299.11" y2="323.29" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="458.24" cy="167.60" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="469.02" y1="328.79" x2="465.03" y2="355.52" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="458.24" y1="167.60" x2="483.72" y2="152.26" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="483.72" cy="152.26" r="5.04" fill="#d64541" stroke="#ffffff" stroke-width="1"/>
+<line x1="401.03" y1="267.24" x2="400.33" y2="289.89" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="422.83" y1="310.08" x2="445.26" y2="307.55" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="489.12" cy="371.47" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="280.45" y1="169.81" x2="280.97" y2="187.22" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="489.12" y1="371.47" x2="465.03" y2="355.52" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="465.03" cy="355.52" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<line x1="406.72" y1="199.28" x2="425.11" y2="203.00" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="277.10" cy="139.55" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="293.10" y1="292.81" x2="291.65" y2="275.76" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="505.90" y1="165.07" x2="483.72" y2="152.26" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="458.24" y1="167.60" x2="450.81" y2="187.19" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="489.12" y1="371.47" x2="492.40" y2="400.66" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="297.82" cy="322.37" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="400.33" cy="289.89" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="400.33" y1="289.89" x2="422.83" y2="310.08" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="422.83" cy="310.08" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="277.10" y1="139.55" x2="280.45" y2="169.81" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="293.10" y1="292.81" x2="297.82" y2="322.37" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="492.40" cy="400.66" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="280.45" cy="169.81" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="285.29" y1="231.41" x2="286.51" y2="231.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="505.90" cy="165.07" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="425.11" cy="203.00" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="277.10" y1="139.55" x2="275.67" y2="114.66" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="425.11" y1="203.00" x2="450.81" y2="187.19" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="450.81" cy="187.19" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="293.10" cy="292.81" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="297.82" y1="322.37" x2="300.65" y2="348.04" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="278.89" cy="86.09" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="275.67" y1="114.66" x2="278.89" y2="86.09" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="275.67" cy="114.66" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="280.45" y1="169.81" x2="282.64" y2="178.82" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="300.65" cy="348.04" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="293.10" y1="292.81" x2="290.64" y2="283.80" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="286.51" cy="231.84" r="5.43" fill="#2f6fdb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="282.64" cy="178.82" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="284.97" y1="206.72" x2="286.51" y2="231.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="288.65" y1="255.09" x2="286.51" y2="231.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="290.64" cy="283.80" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="284.97" y1="206.72" x2="282.64" y2="178.82" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="288.65" y1="255.09" x2="290.64" y2="283.80" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="284.97" cy="206.72" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="288.65" cy="255.09" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="284.97" y1="206.72" x2="286.34" y2="214.84" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="288.55" y1="244.02" x2="288.65" y2="255.09" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="286.34" cy="214.84" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="286.34" y1="214.84" x2="288.55" y2="244.02" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="288.55" cy="244.02" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="286.34" y1="214.84" x2="285.18" y2="192.82" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<line x1="288.55" y1="244.02" x2="290.87" y2="263.36" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="285.18" cy="192.82" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<circle cx="290.87" cy="263.36" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+<line x1="290.87" y1="263.36" x2="272.71" y2="285.22" stroke="#8a949b" stroke-width="3.00" stroke-linecap="round"/>
+<circle cx="272.71" cy="285.22" r="5.81" fill="#6d7a82" stroke="#ffffff" stroke-width="1"/>
+</g>
+<g id="measurements">
+<line x1="285.29" y1="231.41" x2="333.09" y2="231.41" stroke="#c2185b" stroke-width="2.00" stroke-dasharray="6 4"/>
+<text x="309.19" y="205.41" font-size="12" fill="#c2185b" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">1: 2.207 &#197;</text>
+</g>
+<g id="atom-names">
+<text x="298.38" y="226.37" font-size="10" fill="#1a1a1a" text-anchor="start" font-family="Helvetica, Arial, sans-serif" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">FE</text>
+<text x="341.52" y="228.70" font-size="10" fill="#1a1a1a" text-anchor="start" font-family="Helvetica, Arial, sans-serif" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">N11</text>
+</g>
+<g id="table">
+<text x="23.00" y="482.00" font-size="11" fill="#1a1a1a" text-anchor="start" font-family="Menlo, Consolas, monospace" font-weight="bold">1  B:601:HEM:FE - C:602:A1ASU:N11   2.207 &#197;</text>
+<text x="23.00" y="496.00" font-size="11" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">within 0.003 &#197; of the distance between the unrounded coordinates</text>
+<text x="23.00" y="510.00" font-size="11" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">experimental: X-RAY DIFFRACTION; resolution 3.10 &#197;</text>
+<text x="23.00" y="524.00" font-size="11" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">B-factors 70.96 and 79.66 &#197;&#178;; occupancy 1.00 and 1.00</text>
+<text x="23.00" y="538.00" font-size="11" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">scene 8c17cf393943</text>
+</g>
+<g id="caption">
+<text x="23.00" y="561.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">Scene SHA-256 8c17cf393943f161d737856484d6dc0e1928d33704b3326cbab9b8a9efded3e7</text>
+<text x="23.00" y="575.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">distance-figure 1.0.0, rules 35fec0667e2e, input 278bedcd852d</text>
+<text x="23.00" y="589.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">Method, resolution, B-factors and occupancies are read from the file as written and not checked.</text>
+<text x="23.00" y="603.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">Distances are computed here from the coordinates.</text>
+<text x="23.00" y="617.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">Coordinate uncertainty: not recorded in the file and not estimated here</text>
+<text x="23.00" y="631.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">Drawn: 68 of 3529 atoms of the model (B:601:HEM, C:602:A1ASU). Left out by rule: 0 hydrogen atoms, 0</text>
+<text x="23.00" y="645.00" font-size="10" fill="#4d4d4d" text-anchor="start" font-family="Menlo, Consolas, monospace">atoms of other alternate locations. Skipped: 0.</text>
+</g>
+</svg>

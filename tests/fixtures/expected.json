@@ -1,0 +1,1623 @@
+{
+ "altloc_present.cif": {
+  "code": "altloc-present",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "altloc_present_in_shown_residue.cif": {
+  "code": "altloc-present",
+  "mode": "make",
+  "options": {
+   "altloc": "refuse",
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "show": [
+    "D:602:LIG"
+   ]
+  }
+ },
+ "ambiguous_residue.cif": {
+  "code": "atom-ambiguous",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "atom_name_missing.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:XX",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "atom_with_and_without_letter.cif": {
+  "code": "atom-ambiguous",
+  "mode": "make",
+  "options": {
+   "altloc": "first",
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "atoms_on_one_point.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "axis_atom_missing.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NZ"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "axis_atoms_coincide.cif": {
+  "code": "view-undetermined",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NA"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "axis_one_atom.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "bad_altloc_value.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "altloc": "both",
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "bad_b_factor.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "bad_model_number.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "model": 0
+  }
+ },
+ "bad_occupancy.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "bad_source_value.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "source": "both"
+  }
+ },
+ "bad_theme_value.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "theme": "blue"
+  }
+ },
+ "bad_title_symbol.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "title": "<b>x</b>"
+  }
+ },
+ "bare_carriage_return.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "binary_byte.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "blank_lines.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "chain_in_lower_case.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "c:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "chain_missing.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "Z:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "comment_only.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "confidence_for_a_file.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "confidence": "pLDDT",
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "cut_short.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "duplicate_atom.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "duplicate_measurement.cif": {
+  "code": "duplicate-measurement",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ],
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "duplicate_measurement_reversed.cif": {
+  "code": "duplicate-measurement",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ],
+    [
+     "D:602:LIG:N1",
+     "C:601:HEM:FE"
+    ]
+   ]
+  }
+ },
+ "empty.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "empty.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "extra_value.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "figure_of_1001_atoms.cif": {
+  "code": "too-many-atoms",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:NA"
+    ]
+   ],
+   "show": [
+    "D:700:BIG"
+   ]
+  }
+ },
+ "hash_declared_wrongly.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "differs"
+ },
+ "huge_coordinate.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "inf_coordinate.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "input_hash_edited.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "differs"
+ },
+ "insertion_code_missing.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601A:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "label_text_edited.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "differs"
+ },
+ "measurement_changed.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "differs"
+ },
+ "metadata_not_json.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "metric_bad_name.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "confidence": "pLDDT",
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "metrics": [
+    [
+     "p TM",
+     "0.8"
+    ]
+   ],
+   "source": "predicted"
+  }
+ },
+ "metric_without_number.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "confidence": "pLDDT",
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "metrics": [
+    [
+     "pTM",
+     "high"
+    ]
+   ],
+   "source": "predicted"
+  }
+ },
+ "missing_value.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "mixed_line_endings.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "model_missing.cif": {
+  "code": "model-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "model": 2
+  }
+ },
+ "moved_structure.cif": {
+  "code": null,
+  "mode": "support",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "nan_coordinate.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "no_atom_site.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "no_measurement.cif": {
+  "code": "no-measurement",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": []
+  }
+ },
+ "no_metadata.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "no_z_column.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "non_ascii.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "non_ascii.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "not_a_structure.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "not_a_svg.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "number_missing.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:999:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "options_extra_key.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "options_wrong_type.svg": {
+  "code": "not-a-figure",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "refused"
+ },
+ "pdb_bad_serial.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_duplicate_atom.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_model_repeated.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_nan.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_no_atoms.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_short_record.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_unclosed_model.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "pdb_word_coordinate.pdb": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "plane_and_axis.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "plane": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NB",
+    "C:601:HEM:NC",
+    "C:601:HEM:ND"
+   ]
+  }
+ },
+ "plane_atom_missing.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "plane": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NB",
+    "C:601:HEM:NC",
+    "C:601:HEM:NZ"
+   ]
+  }
+ },
+ "plane_collinear.cif": {
+  "code": "plane-bad",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "plane": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC",
+    "C:601:HEM:FE"
+   ]
+  }
+ },
+ "plane_two_atoms.cif": {
+  "code": "plane-bad",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "plane": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ]
+  }
+ },
+ "predicted_without_confidence.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "source": "predicted"
+  }
+ },
+ "residue_name_wrong.cif": {
+  "code": "atom-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:LIG:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "same_atom.cif": {
+  "code": "same-atom",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:FE"
+    ]
+   ]
+  }
+ },
+ "scene_and_hash_edited.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "differs"
+ },
+ "scene_edited.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "valid/pocket.cif",
+  "verdict": "differs"
+ },
+ "selector_blank.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_extra_field.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE:X",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_in_axis.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "x"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_in_plane.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "plane": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NB",
+    "bad"
+   ]
+  }
+ },
+ "selector_in_show.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "show": [
+    "C:601"
+   ]
+  }
+ },
+ "selector_long_number.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:123456789:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_no_atom.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG"
+    ]
+   ]
+  }
+ },
+ "selector_non_ascii.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:F\u00e9",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_space.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:F E",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_symbol.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE;",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "selector_word_number.cif": {
+  "code": "bad-selector",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:six:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "show_residue_missing.cif": {
+  "code": "residue-not-found",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "show": [
+    "Z:1:GLY"
+   ]
+  }
+ },
+ "source_conflict.cif": {
+  "code": "source-conflict",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "confidence": "pLDDT",
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "source": "predicted"
+  }
+ },
+ "structure_moved.svg": {
+  "code": "figure-differs",
+  "mode": "verify",
+  "options": {},
+  "structure": "hostile/moved_structure.cif",
+  "verdict": "differs"
+ },
+ "title_too_long.cif": {
+  "code": "bad-option",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+ },
+ "too_many_measurements.cif": {
+  "code": "too-many",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:NA"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:NB"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:NC"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:ND"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C1A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C2A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C3A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C4A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C5A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C6A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C7A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:C8A"
+    ],
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:CHA"
+    ]
+   ]
+  }
+ },
+ "too_many_metrics.cif": {
+  "code": "too-many",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "confidence": "pLDDT",
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "metrics": [
+    [
+     "m0",
+     "1"
+    ],
+    [
+     "m1",
+     "1"
+    ],
+    [
+     "m2",
+     "1"
+    ],
+    [
+     "m3",
+     "1"
+    ],
+    [
+     "m4",
+     "1"
+    ],
+    [
+     "m5",
+     "1"
+    ],
+    [
+     "m6",
+     "1"
+    ]
+   ],
+   "source": "predicted"
+  }
+ },
+ "too_many_plane_atoms.cif": {
+  "code": "too-many",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "plane": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA",
+    "C:601:HEM:NA"
+   ]
+  }
+ },
+ "too_many_shown.cif": {
+  "code": "too-many",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ],
+   "show": [
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM",
+    "C:601:HEM"
+   ]
+  }
+ },
+ "two_atoms_only.cif": {
+  "code": "view-undetermined",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "unknown_element.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "unknown_element_drawn.cif": {
+  "code": "unknown-element",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "unterminated_quote.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ },
+ "view_symmetric.cif": {
+  "code": "view-undetermined",
+  "mode": "make",
+  "options": {
+   "axis": [],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "C:601:HEM:NA"
+    ]
+   ]
+  }
+ },
+ "word_coordinate.cif": {
+  "code": "structure-refused",
+  "mode": "make",
+  "options": {
+   "axis": [
+    "C:601:HEM:NA",
+    "C:601:HEM:NC"
+   ],
+   "measure": [
+    [
+     "C:601:HEM:FE",
+     "D:602:LIG:N1"
+    ]
+   ]
+  }
+ }
+}
